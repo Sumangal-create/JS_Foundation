@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Javascript DOM examples</title>
+    <style>
+      body {
+        background-color: #1a1a1a;
+        color: aliceblue;
+        text-align: center;
+      }
+      .highlight {
+        background-color: yellow;
+        color: #1a1a1a;
+        font-weight: bold;
+      }
+
+      .hidden {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <section id="example-1">
+      <h2>Accessing DOM elements</h2>
+      <p id="mypara">
+        This is paragraph written by me, thanks! Click the button to Congrats
+        me!
+      </p>
+      <button id="CongratsButton">Congratulations!</button>
+    </section>
+
+    <section id="example-2">
+      <h2>Traversing thr DOM</h2>
+      <ul id="Cities">
+        <li>Tokyo</li>
+        <li>Mumbai</li>
+        <li>London</li>
+        <li>Sydney</li>
+      </ul>
+
+      <button id="highlightFirstCity">Highlight First City</button>
+    </section>
+
+    <section id="example-3">
+      <h2>Manipulating DOM elements</h2>
+      <div id="CoffeeOrder">Order: <span id="CoffeeType">Latte</span></div>
+      <button id="ChangeType">Change order to Espresso</button>
+    </section>
+
+    <section id="example-4">
+      <h2>Creating and Inserting elements</h2>
+      <button id="AddItem">Add Item to the Shopping list</button>
+      <ul id="Shoppinglist">
+        <li>Bread</li>
+        <li>Milk</li>
+      </ul>
+    </section>
+
+    <section id="example-5">
+      <h2>Remove an element from List</h2>
+      <ul id="taskList">
+        <li>Task-1</li>
+        <li>Task-2</li>
+        <li>Task-3</li>
+      </ul>
+
+      <button id="Remove">Remove last task</button>
+    </section>
+
+    <section id="Example-6">
+      <h2>Event Handling in the DOM</h2>
+      <button id="ClickMe">Click me!</button>
+    </section>
+
+    <section id="example-7">
+      <h2>Event Delegation!</h2>
+      <ul id="TeaList">
+        <li id="teaItem">Green Tea</li>
+        <li id="teaItem">Black Tea</li>
+        <li id="teaItem">Oolong Tea</li>
+        <p>Click on any of these to select any one of them</p>
+      </ul>
+    </section>
+
+    <section id="example-8">
+      <h2>Form Handling</h2>
+      <form id="FeedbackForm">
+        <label for="FeedbackFormInput">Your Feedback:</label>
+        <input type="text" id="FeedbackInput" placeholder="Enter Feedback" />
+        <button type="submit">Submit Feedback</button>
+      </form>
+      <p id="FeedbackDisplay"></p>
+    </section>
+
+    <section id="example-9">
+      <h2>DOM Content Loaded</h2>
+      <p id="DomStatus">Waiting for DOM content to load</p>
+    </section>
+
+    <section id="example-10">
+      <h2>Css Classes manipulation</h2>
+      <p id="DescriptionText">This text will change color!</p>
+      <button id="ToggleHighlight">Toggle Highlight</button>
+    </section>
+    <script src="script.js"></script>
+  </body>
+</html>
